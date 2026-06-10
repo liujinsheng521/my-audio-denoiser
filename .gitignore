@@ -1,0 +1,31 @@
+# 数据集（太大，不纳入 git）
+data/
+noisy_test_dns/
+eval_demand_dns/
+test/*.wav
+
+# 校准数据
+calib_infer/
+dataset_infer.txt
+
+# 模型权重
+checkpoint_*/*.pt
+checkpoint_*/*.rknn
+
+# 编译产物
+cpp/build/
+cpp/install/
+cpp/rknn_denoiser
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+.env
+
+# 临时文件
+*.tmp
+*_enhanced.wav
